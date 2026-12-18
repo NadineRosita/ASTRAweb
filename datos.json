@@ -1,10 +1,9 @@
 {
-  "miembros": 33,
+  "miembros": 34,
   "contacto": {
     "email": "astra.etsii@gmail.com",
     "instagram": "https://www.instagram.com/astra.etsii",
-    "linkedin": "https://es.linkedin.com/company/astra-etsii",
-    "discord": "https://discord.gg/a9k8bKVkrk"
+    "linkedin": "https://es.linkedin.com/company/astra-etsii"
   },
   "formularioInscripcion": "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=TmhK77WBHEmpjsezG-bEaWFeOwYvt0BBrL5kpqT_PyRUNDlWQlNWME44R1oxSkNFN0RUWEcxUkpFUy4u",
   "mentorias": {

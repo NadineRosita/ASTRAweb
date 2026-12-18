@@ -5,7 +5,7 @@
 (function () {
   'use strict';
 
-  var DEFAULT_MIEMBROS = 33;
+  var DEFAULT_MIEMBROS = 34;
   var SVG_NS = 'http://www.w3.org/2000/svg';
   var $ = function (id) { return document.getElementById(id); };
   var $$ = function (sel, root) { return Array.prototype.slice.call((root || document).querySelectorAll(sel)); };
@@ -93,7 +93,6 @@
     if (!c) return;
     if (c.instagram) $$('[data-instagram]').forEach(function (a) { a.href = c.instagram; });
     if (c.linkedin) $$('[data-linkedin]').forEach(function (a) { a.href = c.linkedin; });
-    if (c.discord) $$('[data-discord]').forEach(function (a) { a.href = c.discord; });
     if (c.email) $$('[data-email]').forEach(function (a) { a.href = 'mailto:' + c.email; a.textContent = c.email; });
   }
 
